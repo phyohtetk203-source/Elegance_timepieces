@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watches</title>
+    <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
+     <!--=============== BOXICONS ===============-->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <link rel="stylesheet" href="style.css">
+     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"rel="stylesheet"/>
+</head>
+<body>
+    <div class="logo-and-span" id="home">
+            
+        <!-- E&T Logo above span container -->
+        <div class="logo-container">
+            <span class="logo">E&T</span>
+        </div>
+       
+        
+        <!-- Span container -->
+        <div class="span-container">
+                <div>
+                    <a href="index.html" style="text-decoration: none; color: inherit;"><i class="ri-home-6-line"></i></a>
+                </div>
+                <div class="dropdown">
+                    <span><a href="watch.html">Watches</a></span>
+                    <div class="dropdown-content">
+                        <div>
+                            <li><a href="#featured">Featured</a></li>
+                            <li><a href="#Rolex">Rolex</a></li>
+                            <li><a href="#OMEGA">Omega</a></li>
+                            <li><a href="#Gucci">Gucci</a></li>    
+                        </div>
+                        <div>
+                            <img src="image/watch3.png" alt="Watches">
+                        </div>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <span><a href="Jewelry.html">Jewelry</a></span>
+                    <div class="dropdown-content">
+                        <div>
+                            <li><a href="">Feature Products</a></li>
+                        <li><a href=""> New Arrivals</a></li>
+                            <li><a href="">Ring</a></li>
+                            <li><a href="">Necklace</a></li>
+                        </div>
+                        <div>
+                            <img src="img/35.jpg" alt="Jewelry">
+                        </div>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <span><a href="bags.html">Bags Collection</a></span>
+                    <div class="dropdown-content">
+                        <div>
+                            <li><a href="">Louis Vuitton</a></li>
+                            <li><a href="">Dior</a></li>
+                            <li><a href="">Unisex Brand</a></li>
+                        </div>
+                        <div>
+                            <img src="img/lv16.jpg" alt="New Arrivals">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="add">
+                    <div class="nav__menu" id="nav-menu">
+                        <ul class="nav__list">
+                            
+                            <li class="nav__item">
+                                <a href="#featured" class="nav__link">Featured</a>
+                            </li>
+                            <li class="nav__item">
+                                <a href="#Rolex" class="nav__link">ROLEX</a>
+                            </li>
+                            <li class="nav__item">
+                                <a href="#Gucci" class="nav__link">GUCCI</a>
+                            </li>
+                            <li class="nav__item">
+                                <a href="#OMEGA" class="nav__link">OMEGA</a>
+                            </li>
+                        </ul>
+        
+                        <div class="nav__close" id="nav-close">
+                            <i class='bx bx-x' ></i>
+                        </div>
+                    </div>
+                </div>
+        </div>        
+    </div> 
+   
+     <!--==================== HEADER ====================-->
+     <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#home" class="nav__logo">
+                <i class='bx bxs-watch nav__logo-icon'></i> Watches
+            </a>
+
+
+            <div class="nav__btns">
+                <!-- Theme change button -->
+                <i class='bx bx-moon change-theme' id="theme-button"></i>
+
+                <div class="nav__shop" id="cart-shop">
+                    <i class='bx bx-shopping-bag' ></i>
+                </div>
+
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class='bx bx-grid-alt' ></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+     <!--==================== CART ====================-->
+     <div class="cart" id="cart">
+        <i class='bx bx-x cart__close' id="cart-close"></i>
+
+        <h2 class="cart__title-center">My Cart</h2>
+
+        <div class="cart-items" style="height: 63vh; overflow: scroll;">
+                
+          
+            <!-- <div class="cart-item">
+                <img src="img/boxengasse.png" width="80px" alt="">
+                <div class="cart-item-dedail">
+                    <span class="cart-title">Box</span>
+                    <div class="selector">
+                        <i class="fa-solid fa-minus min"></i>
+                        <input type="text" value="1" class="cart-item-value" disabled>
+                        <i class="fa-solid fa-plus sum"></i>
+                    </div>
+                    <span class="cart-item-price">$30.000,00</span>
+                </div>
+               <span class="btn">
+                    <i class="fa-solid fa-trash"></i>
+               </span>
+            </div> -->
+                
+           
+             
+        </div>
+        <div class="cart-total">
+            <div class="total">
+                <strong> Total</strong>
+                <span class="cart-price-total">
+                </span>
+            </div>
+            <button class="checkout">checkout<i class="fa-solid fa-bag-shopping"></i> </button>
+        </div>
+    </div>
+     <!--==================== MAIN ====================-->
+     <main class="main">
+        <!--==================== HOME ====================-->
+        <section class="home">
+            <div class="home__container container grid">
+                <div class="home__img-bg ,c">
+                    <img src="img/home.png" alt="" class="home__img">
+                </div>
+
+                <div class="home__social">
+                    <a href="https://www.facebook.com/" target="_blank" class="home__social-link">
+                        Facebook
+                    </a>
+                    <a href="https://twitter.com/" target="_blank" class="home__social-link">
+                        Twitter
+                    </a>
+                    <a href="https://www.instagram.com/" target="_blank" class="home__social-link">
+                        Instagram
+                    </a>
+                </div>
+
+                <div class="home__data">
+                    <h1 class="home__title ,a">NEW WATCH <br> COLLECTIONS 2024</h1>
+                    <p class="home__description ,b">
+                        Latest arrival of the new imported watches series, 
+                        with a modern and resistant design.
+                    </p>
+                    <span class="home__price">$1245</span>
+
+                    <div class="home__btns">
+                        <a href="#" class="button button--gray button--small">
+                            Discover
+                        </a>
+
+                        <button class="button home__button">ADD TO CART</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+         <!--==================== FEATURED ====================-->
+         <section class="featured section container" id="featured">
+            <h2 class="section__title">
+                Featured
+            </h2>
+
+            <div class="featured__container grid">
+                <article class="featured__card">
+                    <span class="featured__tag">Sale</span>
+
+                    <img src="img/featured1.png" alt="" class="featured__img">
+
+                    <div class="featured__data">
+                        <h3 class="featured__title">Jazzmaster</h3>
+                        <span class="featured__price">$1050</span>
+                    </div>
+
+                    <button class="button featured__button">ADD TO CART</button>
+                </article>
+
+                <article class="featured__card">
+                    <span class="featured__tag">Sale</span>
+
+                    <img src="img/featured2.png" alt="" class="featured__img">
+
+                    <div class="featured__data">
+                        <h3 class="featured__title">Ingersoll</h3>
+                        <span class="featured__price">$250</span>
+                    </div>
+
+                    <button class="button featured__button">ADD TO CART</button>
+                </article>
+
+                <article class="featured__card">
+                    <span class="featured__tag">Sale</span>
+
+                    <img src="img/featured3.png" alt="" class="featured__img">
+
+                    <div class="featured__data">
+                        <h3 class="featured__title">Rose gold</h3>
+                        <span class="featured__price">$890</span>
+                    </div>
+
+                    <button class="button featured__button">ADD TO CART</button>
+                </article>
+            </div>
+        </section>
+          <!--==================== ROLEX====================-->
+          <section class="products section container" id="Rolex">
+            <h2 class="section__title">
+                ROLEX
+            </h2>
+
+            <div class="products__container grid">
+                <article class="products__card">
+                    <img src="img/featured-4.jpg" alt="" class="products__img">
+
+                    <h3 class="products__title">Rolex</h3>
+                    <span class="products__price">$1800</span>
+
+                    <button class="products__button">
+                        <i class='bx bx-shopping-bag'></i>
+                    </button>
+                </article>
+
+                <article class="products__card">
+                    <img src="img/featured-5.jpg" alt="" class="products__img">
+
+                    <h3 class="products__title">Rolex</h3>
+                    <span class="products__price">$1350</span>
+
+                    <button class="products__button">
+                        <i class='bx bx-shopping-bag'></i>
+                    </button>
+                </article>
+
+                <article class="products__card">
+                    <img src="img/featured-6.jpg" alt="" class="products__img">
+
+                    <h3 class="products__title">Rolex</h3>
+                    <span class="products__price">$8706</span>
+
+                    <button class="products__button">
+                        <i class='bx bx-shopping-bag'></i>
+                    </button>
+                </article>
+
+                <article class="products__card">
+                    <img src="img/product4.png" alt="" class="products__img">
+
+                    <h3 class="products__title">Rolex</h3>
+                    <span class="products__price">$6500</span>
+
+                    <button class="products__button">
+                        <i class='bx bx-shopping-bag'></i>
+                    </button>
+                </article>
+
+                <article class="products__card">
+                    <img src="img/product5.png" alt="" class="products__img">
+
+                    <h3 class="products__title">Rolex</h3>
+                    <span class="products__price">$9050</span>
+
+                    <button class="products__button">
+                        <i class='bx bx-shopping-bag'></i>
+                    </button>
+                </article>
+            </div>
+        </section>
+        <section class="products section container" id="Gucci">
+            <h2 class="section__title">
+                GUCCI
+            </h2>
+
+            <div class="products__container grid">
+                <article class="products__card">
+                    <img src="img/featured-10.jpg" alt="" class="products__img">
+
+                    <h3 class="products__title">Gucci</h3>
+                    <span class="products__price">$1500</span>
+
+                    <button class="products__button">
+                        <i class='bx bx-shopping-bag'></i>
+                    </button>
+                </article>
+
+                <article class="products__card">
+                    <img src="img/featured-11.jpg" alt="" class="products__img">
+
+                    <h3 class="products__title">Gucci</h3>
+                    <span class="products__price">$1880</span>
+
+                    <button class="products__button">
+                        <i class='bx bx-shopping-bag'></i>
+                    </button>
+                </article>
+                
+                <article class="products__card">
+                    <img src="img/featured-12.jpg" alt="" class="products__img">
+
+                    <h3 class="products__title">Gucci</h3>
+                    <span class="products__price">$1450</span>
+
+                    <button class="products__button">
+                        <i class='bx bx-shopping-bag'></i>
+                    </button>
+                </article>
+
+
+               
+            </div>
+        </section>
+        <section class="products section container" id="OMEGA">
+            <h2 class="section__title">
+                OMEGA
+            </h2>
+
+            <div class="products__container grid">
+                <article class="products__card">
+                    <img src="img/featured-7.jpg" alt="" class="products__img">
+
+                    <h3 class="products__title">Omega</h3>
+                    <span class="products__price">$1600</span>
+
+                    <button class="products__button">
+                        <i class='bx bx-shopping-bag'></i>
+                    </button>
+                </article>
+
+                <article class="products__card">
+                    <img src="img/featured-8.jpg" alt="" class="products__img">
+
+                    <h3 class="products__title">Omega</h3>
+                    <span class="products__price">$1950</span>
+
+                    <button class="products__button">
+                        <i class='bx bx-shopping-bag'></i>
+                    </button>
+                </article>
+
+                <article class="products__card">
+                    <img src="img/featured-9.jpg" alt="" class="products__img">
+
+                    <h3 class="products__title">Omega</h3>
+                    <span class="products__price">$870</span>
+
+                    <button class="products__button">
+                        <i class='bx bx-shopping-bag'></i>
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+
+    </main>
+<!--==================== FOOTER ====================-->
+<footer class="footer section">
+    <div class="footer__container container grid">
+        <div class="footer__content">
+            <h3 class="footer__title">Our information</h3>
+
+            <ul class="footer__list">
+                <li>1234 - Peru</li>
+                <li>La Libertad 43210</li>
+                <li>123-456-789</li>
+            </ul>
+        </div>
+        <div class="footer__content">
+            <h3 class="footer__title">About Us</h3>
+
+            <ul class="footer__links">
+                <li>
+                    <a href="#" class="footer__link">Support Center</a>
+                </li>
+                <li>
+                    <a href="#" class="footer__link">Customer Support</a>
+                </li>
+                <li>
+                    <a href="#" class="footer__link">About Us</a>
+                </li>
+                <li>
+                    <a href="#" class="footer__link">Copy Right</a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="footer__content">
+            <h3 class="footer__title">Product</h3>
+
+            <ul class="footer__links">
+                <li>
+                    <a href="#" class="footer__link">Road bikes</a>
+                </li>
+                <li>
+                    <a href="#" class="footer__link">Mountain bikes</a>
+                </li>
+                <li>
+                    <a href="#" class="footer__link">Electric</a>
+                </li>
+                <li>
+                    <a href="#" class="footer__link">Accesories</a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="footer__content">
+            <h3 class="footer__title">Social</h3>
+
+            <ul class="footer__social">
+                <a href="https://www.facebook.com/" target="_blank" class="footer__social-link">
+                    <i class='bx bxl-facebook'></i>
+                </a>
+
+                <a href="https://twitter.com/" target="_blank" class="footer__social-link">
+                    <i class='bx bxl-twitter' ></i>
+                </a>
+
+                <a href="https://www.instagram.com/" target="_blank" class="footer__social-link">
+                    <i class='bx bxl-instagram' ></i>
+                </a>
+            </ul>
+        </div>
+    </div>
+
+    <span class="footer__copy">&#169;University of Computer Studies(Mandalay)</span>
+</footer>
+<script src="main.js"></script>
+<script src="./addtocart.js"></script>
+<script src="https://unpkg.com/scrollreveal"></script>
+
+</body>
+</html>

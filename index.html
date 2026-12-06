@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegance & Timepieces |E&T</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Cinzel+Decorative:wght@700&display=swap" rel="stylesheet">
+   
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"rel="stylesheet"/>
+  <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <!-- Example for Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<!-- Include ScrollReveal.js -->
+<script src="https://unpkg.com/scrollreveal"></script>
+
+    <link rel="stylesheet" href="index.css">
+   
+   
+</head>
+<body>
+    <div class="main-title" id="home">
+        
+        <div class="logo-and-span">
+            
+            <!-- E&T Logo above span container -->
+            <div class="logo-container">
+                <span class="logo">E&T</span>
+            </div>
+           
+            
+            <!-- Span container -->
+            <div class="span-container">
+                <div><a href="home" style="text-decoration: none; color: inherit;"><i class="ri-home-6-line"></i></a></div>
+                <div class="dropdown">
+                    <span><a href="watch.html">Watches</a></span>
+                    <div class="dropdown-content">
+                        <div>
+                            <li><a href="">Rolex</a></li>
+                            <li><a href="">Omega</a></li>
+                            <li><a href="">Gucci</a></li>
+                            
+                        </div>
+                        <div>
+                            <img src="image/watch3.png" alt="Watches">
+                        </div>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <span><a href="Jewelry.html">Jewelry</a></span>
+                    <div class="dropdown-content">
+                        <div>
+                            <li><a href="">Feature Products</a></li>
+                           <li><a href=""> New Arrivals</a></li>
+                            <li><a href="">Ring</a></li>
+                            <li><a href="">Necklace</a></li>
+                        </div>
+                        <div>
+                            <img src="img/35.jpg" alt="Jewelry">
+                        </div>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <span><a href="bags.html">Bags Collection</a></span>
+                    <div class="dropdown-content">
+                        <div>
+                            <li><a href="">Louis Vuitton</a></li>
+                            <li><a href="">Dior</a></li>
+                            <li><a href="">Unisex Brand</a></li>
+                        </div>
+                        <div>
+                            <img src="img/lv16.jpg" alt="New Arrivals">
+                        </div>
+                    </div>
+                </div>
+                <div><a href="" style="text-decoration: none; color: inherit;"><i class="ri-shopping-cart-2-line"></i></a></div>
+            </div>
+              
+              
+        </div>    
+    </div>
+        
+            <div class="title-and-image" >
+                <div class="title-container">
+                    <div class="title-container-word">Elegance &<span> Timepieces</span></div>
+                    <div class="search-bar-icon revealed">
+                        <input type="text" class="title-search-bar " placeholder="Search...">
+                        <i class="fa fa-search"></i> <!-- Font Awesome search icon -->
+                    </div>
+                </div>
+                <div class="title-container-image">
+                    <div class="image">
+                        <img src="image/watch5.jpg" alt="Watch Image" width="" class="container-image-one" id="myImage">
+                    </div>
+                </div>
+                
+            </div>
+            
+            <script src="index.js" rel="javascript"></script>
+
+            <div class="scroll_dropdown">
+                <div class="button_hover">
+                    <button class="dropdown-btn"><a href="" style="text-decoration: none; color: inherit;"><i class="ri-menu-line"></i></a></button>
+                </div>
+                <div class="scroll_down_content">
+                    Elegance & Timepieces
+                </div>
+                <div class="webpage-dropdown">
+                    <a href="#home">Home</a>
+                    <a href="watch.html">Watch</a>
+                    <a href="Jewelry.html">Jewelry</a>
+                    <a href="bags.html">Bags Collection</a>
+                    <a href="Contactus.html">Contact us</a>
+                </div>
+            </div>
+            <script>
+                document.querySelector('.dropdown-btn').addEventListener('click', function() {
+                    var content = document.querySelector('.webpage-dropdown');
+                    content.style.display = content.style.display === 'block' ? 'none' : 'block';
+
+                    // Scroll the page to the top
+                    window.scrollTo(0, 0);
+                    });
+
+                    // Optional: Hide the dropdown if clicking outside of it
+                    window.addEventListener('click', function(event) {
+                    if (!event.target.matches('.dropdown-btn')) {
+                        var dropdowns = document.querySelectorAll('.webpage-dropdown');
+                        dropdowns.forEach(function(dropdown) {
+                        if (dropdown.style.display === 'block') {
+                            dropdown.style.display = 'none';
+                        }
+                        });
+                    }
+                    });
+            </script>    
+     
+    <div class="main-content-body">
+        <div class="welcome-section" >
+            <h2>Welcome to Our Exclusive Store</h2>
+            <p>We are thrilled to have you visit our store. Here, you’ll find a diverse range of luxury watches and exquisite 
+              jewelry pieces that cater to all tastes and preferences. 
+            </p>
+        </div>
+        <div class="title-and-store" >
+            
+            <!-- Product Listing -->
+            <div class="store-container man" >
+                <div class=" man-watch-image">
+                    <img src="image/man_watch (5).jpg" height="570px" alt="Luxury Watch" id="man_Watch_Changing">
+                    <h2>Luxury Watch</h2>
+                    <p></p>
+                    <button class="btn-add-to-cart"><a href="#watch.html" style="color:inherit;">Shop Now</a></button>
+                </div>
+                <script type="text/javascript">
+                    var interVaild;
+                    var imageIndex = 0;
+                    var images = [
+                        'image/man_watch (1).jpg',
+                        'image/man_watch (7).jpg',
+                        'image/man_watch (4).jpg',
+                        'image/man_watch (6).jpg',
+                        'image/man_watch (8).jpg',
+                         'image/man_watch (9).jpg',
+                    ];
+                 
+                    function changeImage() {
+                        var imageElement = document.getElementById('man_Watch_Changing');
+                        imageIndex = (imageIndex + 1) % images.length;
+                        imageElement.src = images[imageIndex];
+                    }
+                 
+                    function startInterval() {
+                        interVaild = setInterval(changeImage, 1500);
+                    }
+                 
+                    function stopInterval() {
+                        clearInterval(interVaild);
+                    }
+                 
+                    // Automatically start the image slider when the page loads
+                    window.onload = startInterval;
+                 </script>
+                 
+                <div class="section-title man-watch-title" >
+                    <h2>Man Watch</h2>
+                    <p>Discover our curated selection of luxury watches. Each piece has been chosen for
+                       its exceptional craftsmanship, timeless design, and unmatched quality. From classic to 
+                       contemporary styles, our collection includes top brands and unique timepieces that are
+                        perfect for any occasion. Whether you’re treating yourself or searching for a gift, you’ll
+                       find something extraordinary here. Explore our featured products and experience the elegance and sophistication of fine watches.</p>
+                </div>
+    
+                
+            </div>
+        </div>
+           
+        <div class="title-and-store">
+            <div class="section-title">
+                <h2>Woman Watch</h2>
+                <p>Discover our curated selection of luxury watches. Each piece has been chosen for
+                    its exceptional craftsmanship, timeless design, and unmatched quality. From classic to 
+                    contemporary styles, our collection includes top brands and unique timepieces that are
+                     perfect for any occasion. Whether you’re treating yourself or searching for a gift, you’ll
+                    find something extraordinary here. Explore our featured products and experience the elegance and sophistication of fine watches.</p>
+              </div>
+            <swiper-container class="mySwiper" pagination="true">
+                <swiper-slide>
+                    <div class="product-item">
+                        <img src="image/man_watch (5).jpg" alt="Luxury Watch">
+                        <h2>Luxury Watch</h2>
+                        <p>$299.99</p>
+                        <button class="btn-add-to-cart">Add to Cart</button>
+                    </div>
+                </swiper-slide>
+                <swiper-slide>
+                    <div class="product-item">
+                        <img src="image/man_watch (5).jpg" alt="Luxury Watch">
+                        <h2>Luxury Watch</h2>
+                        <p>$299.99</p>
+                        <button class="btn-add-to-cart">Add to Cart</button>
+                    </div>
+                </swiper-slide>
+                <swiper-slide>slide</swiper-slide>
+                
+            </swiper-container>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
+       
+        <section class="bgimage"></section>
+
+        <div class="jewelry-section-container">
+            <div class="jewelry-section" >
+                <h2>Jewelry Collection</h2>
+                <p>Discover our exquisite jewelry collection featuring timeless pieces and modern designs. Whether you're looking for elegant earrings, stunning rings, or beautiful necklaces, our curated selection offers something for everyone. Each piece is crafted with attention to detail and quality, ensuring you find the perfect accessory for any occasion. Explore our range and enhance your style with our exceptional jewelry.</p>
+                <div class="jewelry-items">
+                    <div class="jewelry-item" class="scroll">
+                        <img src="image/earring (1).jpg" alt="Elegant Earrings">
+                        <h3>Elegant Earrings</h3>
+                        <p>$199.99</p>
+                        <button class="btn-add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="jewelry-item">
+                        <img src="image/earring (2).jpg" alt="Stunning Ring">
+                        <h3>Stunning Ring</h3>
+                        <p>$299.99</p>
+                        <button class="btn-add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="jewelry-item">
+                        <img src="image/earring (4).jpg" alt="Beautiful Necklace">
+                        <h3>Beautiful Necklace</h3>
+                        <p>$349.99</p>
+                        <button class="btn-add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="jewelry-item">
+                        <img src="img/18.jpg" alt="Beautiful Necklace">
+                        <h3>Beautiful Necklace</h3>
+                        <p>$349.99</p>
+                        <button class="btn-add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="bag-section" class="scroll">
+            <div class="bag-title">
+                <h5>Explore Branded Edition</h5>
+                <h2>Bag Collection</h2>
+                <p>Explore our collection of stylish and functional bags. From sleek handbags to spacious totes, our range offers something for every occasion. Crafted with quality materials and designed with attention to detail, these bags are perfect for both everyday use and special events. Discover the perfect 
+                bag to complement your style and enhance your wardrobe.</p>
+            </div>
+            <div class="bag-slider">
+                <div class="bag-slide">
+                    <img src="image/bag3.png" alt="Elegant Handbag">
+                    <h3>Elegant Handbag</h3>
+                    <p>$149.99</p>
+                    <button class="btn-add-to-cart">Add to Cart</button>
+                </div>
+                <div class="bag-slide">
+                    <img src="image/bag3.png" alt="Elegant Handbag">
+                    <h3>Elegant Handbag</h3>
+                    <p>$149.99</p>
+                    <button class="btn-add-to-cart">Add to Cart</button>
+                </div>
+                <div class="bag-slide">
+                    <img src="image/bag3.png" alt="Elegant Handbag">
+                    <h3>Elegant Handbag</h3>
+                    <p>$149.99</p>
+                    <button class="btn-add-to-cart">Add to Cart</button>
+                </div>
+                <div class="bag-slide">
+                    <img src="image/bag3.png" alt="Elegant Handbag">
+                    <h3>Elegant Handbag</h3>
+                    <p>$149.99</p>
+                    <button class="btn-add-to-cart">Add to Cart</button>
+                </div>
+                
+            </div>
+        </div>
+
+    <section class="subscribe" class="scroll">
+        <div class=" subscribe__container">
+          <div class="subscribe_title">
+            <h2>Subscribe Our Newsletter</h2>
+            <p>
+              Be the first to know about our latest arrivals, exclusive offers,
+              and insider updates by subscribing to our newsletter.
+            </p>
+          </div>
+          <div class="subscribe_button">
+            <button class="btn">SUBSCRIBE</button>
+          </div>
+        </div>
+      </section>
+
+    <footer class="footer" class="scroll">
+        <div class="section__container footer__container">
+          <div class="footer__col">
+            <h4>Our Information</h4>
+            <ul class="footer__links">
+              <li><a href="#">Return Policy</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms & Condition</a></li>
+              <li><a href="#">Site Map</a></li>
+              <li><a href="#">Store House</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>About Us</h4>
+            <ul class="footer__links">
+              <li><a href="#">Support Center</a></li>
+              <li><a href="#">Customer Support</a></li>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Copy Right</a></li>
+              <li><a href="#">Popular Campaign</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Product</h4>
+            <ul class="footer__links">
+              <li><a href="#">Sports Watches</a></li>
+              <li><a href="#">Cornographic Watches</a></li>
+              <li><a href="#">Digital Watches</a></li>
+              <li><a href="#">Mechanical Watches</a></li>
+              <li><a href="#">Accessories</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Support</h4>
+            <ul class="footer__links">
+              <li><a href="#">Product Help</a></li>
+              <li><a href="#">Service & Warranty</a></li>
+              <li><a href="#">Righting Beats</a></li>
+              <li><a href="#">Authorizes Service</a></li>
+              <li><a href="#">Customer Care</a></li>
+            </ul>
+          </div>
+        </div>
+        
+      </footer>
+  
+    </div>
+       
+</body>
+</html>
